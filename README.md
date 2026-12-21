@@ -1,4 +1,4 @@
-# TalentFinder · Mohamed Bourki · IRISI 2
+# TalentFinder · Amine AAOUAD · IRISI 2
 
 ## Démarrer
 1. Décompresser le ZIP et ouvrir le dossier TalentFinder dans Visual Studio Code.
