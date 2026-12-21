@@ -1,0 +1,118 @@
+@media (max-width: 1150px) {
+  .navbar-nav {
+    gap: 2px;
+  }
+  .saved {
+    margin-right: 12px;
+  }
+  .hero {
+    padding: 36px;
+  }
+  .card {
+    padding: 18px;
+  }
+  .first {
+    left: 2%;
+  }
+  .last {
+    right: 3%;
+  }
+}
+@media (max-width: 991px) {
+  .nav-link.active:after,
+  .art {
+    display: none;
+  }
+  .navbar {
+    min-height: 68px;
+  }
+  .navbar-collapse {
+    padding-block: 18px;
+  }
+  .saved {
+    margin: 12px 0 20px;
+  }
+  .hero .intro {
+    width: 100%;
+  }
+  .filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+  .filters .btn {
+    grid-column: span 2;
+  }
+}
+@media (max-width: 600px) {
+  .container {
+    padding-inline: 16px;
+  }
+  main {
+    padding-top: 20px;
+  }
+  .hero,
+  .panel {
+    padding: 24px 16px;
+    border-radius: 17px;
+  }
+  .hero h1 {
+    font-size: clamp(26px, 7.9vw, 38px);
+  }
+  .hero p {
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+  .popular {
+    gap: 6px;
+    font-size: 12px;
+  }
+  .popular button {
+    padding: 4px 8px;
+  }
+  .searchbox {
+    padding: 6px 6px 6px 10px;
+    gap: 6px;
+  }
+  .searchbox .btn {
+    font-size: 12px;
+    padding: 12px 10px;
+  }
+  .searchbox .btn svg {
+    display: none;
+  }
+  .searchbox input {
+    font-size: 14px;
+  }
+  .sectionTitle {
+    margin: 24px 0 16px;
+  }
+  .sectionTitle a {
+    font-size: 12px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  h1,
+  .panel h1 {
+    font-size: 24px;
+  }
+  .tools {
+    flex-wrap: wrap;
+  }
+  .filters {
+    gap: 9px;
+  }
+  .filters label {
+    font-size: 11px;
+  }
+  .detail .avatar {
+    width: 42px;
+    height: 42px;
+  }
+  .modal-body {
+    padding: 16px;
+  }
+  .btn {
+    padding: 10px 12px;
+  }
+}

@@ -1,0 +1,8 @@
+Nadia Lahlou
+Développeuse Java
+Ville : Marrakech
+Expérience : 3 ans
+Niveau : Master
+Compétences : Java, Spring Boot, SQL, Docker
+Langues : Français, Anglais
+Développement de services de réservation avec Spring Boot et PostgreSQL.

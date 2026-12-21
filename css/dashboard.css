@@ -1,0 +1,10 @@
+.stat {
+  gap: 10px;
+}
+.stat strong {
+  font-size: 34px;
+}
+.chart {
+  height: 350px;
+  position: relative;
+}
